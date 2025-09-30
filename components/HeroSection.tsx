@@ -37,7 +37,6 @@ export default function HeroSection() {
           buttonsRef.current?.children || [],
           {
             y: 30,
-            opacity: 0,
             duration: 0.6,
             stagger: 0.15,
             ease: "power3.out",
@@ -113,7 +112,7 @@ export default function HeroSection() {
               <Button
                 onClick={() => handleNavClick("#appointment")}
                 size="lg"
-                className="bg-gradient-to-r from-[#8B7355] to-[#5A4A3A] hover:from-[#5A4A3A] hover:to-[#8B7355] text-white px-8 py-6 text-lg rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105"
+                className="bg-gradient-to-r from-[#8B7355] to-[#5A4A3A] hover:from-[#5A4A3A] hover:to-[#8B7355] text-white  text-lg rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105"
               >
                 Book an Appointment
               </Button>
@@ -121,7 +120,7 @@ export default function HeroSection() {
                 onClick={() => handleNavClick("#services")}
                 size="lg"
                 variant="outline"
-                className="border-2 border-[#8B7355] text-[#5A4A3A] hover:bg-[#8B7355] hover:text-white px-8 py-6 text-lg rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+                className="border-2 border-[#8B7355] text-[#5A4A3A] hover:bg-[#8B7355] hover:text-white  text-lg rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
               >
                 Our Services
               </Button>
