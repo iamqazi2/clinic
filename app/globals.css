@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --beige: 40 20% 92%;
+    --beige-dark: 35 15% 82%;
+    --natural-white: 0 0% 98%;
+    --warm-brown: 25 35% 25%;
+    --accent-gold: 40 80% 65%;
+
+    --background: var(--natural-white);
+    --foreground: var(--warm-brown);
+    --card: var(--natural-white);
+    --card-foreground: var(--warm-brown);
+    --popover: var(--natural-white);
+    --popover-foreground: var(--warm-brown);
+    --primary: var(--warm-brown);
+    --primary-foreground: var(--natural-white);
+    --secondary: var(--beige);
+    --secondary-foreground: var(--warm-brown);
+    --muted: var(--beige);
+    --muted-foreground: 25 10% 45%;
+    --accent: var(--beige-dark);
+    --accent-foreground: var(--warm-brown);
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: var(--natural-white);
+    --border: var(--beige-dark);
+    --input: var(--beige-dark);
+    --ring: var(--warm-brown);
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-[#FAFAF8] text-foreground;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .glass-effect {
+    background: rgba(250, 250, 248, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(228, 221, 210, 0.3);
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(228, 221, 210, 0.5);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #5A4A3A 0%, #8B7355 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
