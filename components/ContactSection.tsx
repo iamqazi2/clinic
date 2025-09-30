@@ -176,10 +176,11 @@ export default function ContactSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 gap-12 max-w-6xl mx-auto">
-          {/* Contact Form */}
-          <div className="contact-card group">
-            <div className="relative w-full">
+        <div className="flex flex-col gap-12 max-w-6xl mx-auto">
+          <div className="flex flex-col lg:flex-row gap-12">
+            {/* Contact Form */}
+            <div className="contact-card group">
+              <div className="relative w-full">
               {/* Glow Effect */}
               <div className="absolute -inset-[1px] bg-gradient-to-br from-[#D4AF37]/20 to-[#8B7355]/20 rounded-3xl opacity-0 group-hover:opacity-100 blur-xl transition-all duration-500"></div>
 
@@ -266,9 +267,9 @@ export default function ContactSection() {
             </div>
           </div>
 
-          {/* Contact Information */}
-          <div className="contact-card group">
-            <div className="relative w-full">
+            {/* Contact Information */}
+            <div className="contact-card group">
+              <div className="relative w-full">
               <div className="absolute -inset-[1px] bg-gradient-to-br from-[#D4AF37]/20 to-[#8B7355]/20 rounded-3xl opacity-0 group-hover:opacity-100 blur-xl transition-all duration-500"></div>
 
               <div className="relative bg-white/40 backdrop-blur-xl rounded-3xl p-8 border border-white/60 shadow-xl hover:shadow-2xl transition-all duration-500">
@@ -335,9 +336,10 @@ export default function ContactSection() {
               </div>
             </div>
           </div>
+        </div>
 
-          {/* Google Map */}
-          <div className="contact-card group col-span-2">
+        {/* Google Map */}
+        <div className="contact-card group w-full">
             <div className="relative w-full">
               <div className="absolute -inset-[1px] bg-gradient-to-br from-[#D4AF37]/20 to-[#8B7355]/20 rounded-3xl opacity-0 group-hover:opacity-100 blur-xl transition-all duration-500"></div>
 
